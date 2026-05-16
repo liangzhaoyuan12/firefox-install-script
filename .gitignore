@@ -1,0 +1,2 @@
+# Ignore Firefox release tarballs
+firefox-*.tar.xz
